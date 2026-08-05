@@ -80,14 +80,3 @@ Interactive 3D portfolio built with Three.js, deployed on GitHub Pages.
 <img src="https://img.shields.io/badge/React-0D1117?style=flat-square&logo=react&logoColor=61DAFB"> <img src="https://img.shields.io/badge/Tailwind_CSS-0D1117?style=flat-square&logo=tailwindcss&logoColor=38BDF8"> <img src="https://img.shields.io/badge/Three.js-0D1117?style=flat-square&logo=threedotjs&logoColor=FFFFFF">
 
 <br>
-
-## Problem solving
-
-<p align="center">
-  <img src="https://leetcard.jacoblin.cool/thequantumguy?theme=nord&font=Karla&ext=heatmap" alt="LeetCode stats" width="500">
-</p>
-
-<p align="center">
-  <img src="https://github-readme-stats.vercel.app/api?username=thequantummenece&show_icons=true&hide_border=true&bg_color=00000000&title_color=6ED6D6&text_color=8B95A5&icon_color=FFA116&hide=issues" alt="GitHub stats" height="165">
-  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=thequantummenece&layout=compact&hide_border=true&bg_color=00000000&title_color=6ED6D6&text_color=8B95A5&langs_count=6" alt="Top languages" height="165">
-</p>
