@@ -17,7 +17,7 @@
 
 ## What I work on
 
-Software Engineer at **Innovaccer**, building backend services and distributed data pipelines. In practice: Django and DRF, Celery task orchestration on Redis, multi-database routing across PostgreSQL and Snowflake, and forecasting engines over healthcare claims data at multi-tenant scale. C++ for algorithms and contest problem-solving.
+Software Engineer , building backend services and distributed data pipelines. In practice: Django and DRF, Celery task orchestration on Redis, multi-database routing across PostgreSQL and Snowflake, and forecasting engines over healthcare claims data at multi-tenant scale. C++ for algorithms and contest problem-solving.
 
 The layer I find most interesting is where algorithms meet architecture — why a system reaches for quorum agreement instead of synchronous replication, where a consistency model actually breaks under partition, what an index really costs you on the write path.
 
